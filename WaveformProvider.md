@@ -113,8 +113,11 @@ Shader "Es/WaveformProvider/Sample/WaveNormal"
 ```
 
 The result of WaveConductor.Output comes in '_WaveTex'.
+With this shader, we output the normal of the wave as it is.
 
-
+<p align="center">
+   <img src="https://github.com/EsProgram/WaveformProvider/blob/master/Image/004.gif" width="600"/>
+</p>
 
 
 
