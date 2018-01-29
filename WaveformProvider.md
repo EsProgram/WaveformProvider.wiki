@@ -13,10 +13,10 @@ The output can be set and acquired from WaveConductor.Output.
 
 ```cs
 //set output
-GetComponent<WaveConductor>()Output = new RenderTexture(...)
+GetComponent<WaveConductor>().Output = new RenderTexture(...)
 
 //get output
-var output = GetComponent<WaveConductor>()Output;
+var output = GetComponent<WaveConductor>().Output;
 ```
 
 ## Shader Library
